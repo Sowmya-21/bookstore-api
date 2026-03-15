@@ -45,3 +45,32 @@ POST /api/orders
 PUT /api/orders/{id}/status  
 
 ## Project Structure
+
+src
+├── controller
+├── service
+├── repository
+├── model
+├── security
+└── config
+
+
+## Running the Project
+
+Clone the repository
+git clone https://github.com/Sowmya-21/bookstore-api.git
+
+Navigate to project folder
+cd bookstore-api
+
+Run the application
+mvn spring-boot:run
+
+Server runs at
+http://localhost:8080
+
+
+## Author
+
+Sowmya Kanaparthi  
+B.Tech Information Technology  
